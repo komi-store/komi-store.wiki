@@ -3,7 +3,7 @@
 This app uses **GitHub’s official OAuth Device Flow** to authenticate users.
 Authentication is required **only** to increase GitHub API rate limits and ensure the app works reliably.
 
-## 🔒 Security & Privacy
+### 🔒 Security & Privacy
 - You always log in **directly on github.com**
 - This app **never sees your password**
 - I **do not get access** to your GitHub account
@@ -13,7 +13,7 @@ Authentication is required **only** to increase GitHub API rate limits and ensur
 
 The authorization page may show my GitHub username because the OAuth app is registered under my account — **this does NOT mean my account gains access to yours.**
 
-## 🚦 Why authentication is necessary
+### 🚦 Why authentication is necessary
 GitHub enforces strict API limits:
 - **Unauthenticated**: 60 requests per hour
 - **Authenticated**: ~5000 requests per hour (per user)
@@ -24,7 +24,7 @@ This app needs to:
 - verify installer assets
 Without authentication, the app would hit rate limits very quickly and fail to function properly.
 
-## 🔑 Why not use a personal access token?
+### 🔑 Why not use a personal access token?
 OAuth is safer and recommended because:
 - no manual token copying
 - limited scopes
