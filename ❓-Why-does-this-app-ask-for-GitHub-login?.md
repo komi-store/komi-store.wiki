@@ -1,5 +1,3 @@
-# ❓ Why does this app ask for GitHub login?
-
 This app uses **GitHub’s official OAuth Device Flow** to authenticate users.
 Authentication is required **only** to increase GitHub API rate limits and ensure the app works reliably.
 
